@@ -1,0 +1,1 @@
+Welcome to the JWT-SECURITY-SPRING-BOOT-STARTER wiki!
